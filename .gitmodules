@@ -1,0 +1,3 @@
+[submodule "lib/OnionGraphReshuffler"]
+	path = lib/OnionGraphReshuffler
+	url = https://github.com/antoineallard/onion-graph-reshuffler.git
