@@ -1,0 +1,11 @@
+{
+    "assortativity": -0.49140601355868696,
+    "number-of-connected-components": 1,
+    "spectral-gap": 0.2853322788324431,
+    "total-effective-resistance": 8513.90554793658,
+    "average-eccentricity": 4.548076923076923,
+    "average-shortest-path-length": 3.0365944734876775,
+    "largest-component-size": 104,
+    "network-diameter": 6.0,
+    "number-of-spanning-forests": 50.63749045543383
+}
