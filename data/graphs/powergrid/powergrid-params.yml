@@ -1,0 +1,1109 @@
+name: powergrid
+valid: true
+mixing-times:
+  simulations:
+    models:
+      cm:
+        2:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.1
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+      ccm:
+        2:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.1
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+      lcm:
+        2:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.1
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+        3:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 2
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+        4:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 2
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 2
+        8:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 10
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+        12:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 10
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+  figures:
+    assortativity-each-model-all-chains:
+      models:
+        cm:
+          2:
+            color-id: 0
+            plot-right-limit: 200
+            burn-in: 50
+            individual-chains: ["00"]
+        lcm:
+          2:
+            color-id: 1
+            plot-right-limit: 1_000
+            burn-in: 800
+            individual-chains: ["00"]
+          3:
+            color-id: 2
+            plot-right-limit: 20_000
+            burn-in: 2_500
+            individual-chains: ["00"]
+          4:
+            color-id: 3
+            plot-right-limit: 20_000
+            burn-in: 3_000
+            individual-chains: ["01"]
+          8:
+            color-id: 6
+            plot-right-limit: 100_000
+            burn-in: 25_000
+            individual-chains: ["00"]
+          12:
+            color-id: 8
+            plot-right-limit: 500_000
+            burn-in: 70_000
+            individual-chains: ["00"]
+    largest-eigenval-each-model-all-chains:
+      models:
+        ccm:
+          2:
+            color-id: 0
+            plot-right-limit: 1000
+            burn-in: 400
+            individual-chains: ["00"]
+generating-samples:
+  simulations:
+    models:
+      cm:
+        2:  # order of the swaps
+          burn-in: 50
+          chains:
+            0:  # id of the chain
+              number-of-samples: 2_000
+            1:  # id of the chain
+              number-of-samples: 2_000
+            2:  # id of the chain
+              number-of-samples: 2_000
+            3:  # id of the chain
+              number-of-samples: 2_000
+            4:  # id of the chain
+              number-of-samples: 2_000
+      lcm:
+        2:  # order of the swaps
+          burn-in: 800
+          chains:
+            0:  # id of the chain
+              number-of-samples: 2_000
+            1:  # id of the chain
+              number-of-samples: 2_000
+            2:  # id of the chain
+              number-of-samples: 2_000
+            3:  # id of the chain
+              number-of-samples: 2_000
+            4:  # id of the chain
+              number-of-samples: 2_000
+        3:
+          burn-in: 2500
+          chains:
+            0:  # id of the chain
+              number-of-samples: 1_000
+            1:  # id of the chain
+              number-of-samples: 1_000
+            2:  # id of the chain
+              number-of-samples: 1_000
+            3:  # id of the chain
+              number-of-samples: 1_000
+            4:  # id of the chain
+              number-of-samples: 1_000
+            5:  # id of the chain
+              number-of-samples: 1_000
+            6:  # id of the chain
+              number-of-samples: 1_000
+            7:  # id of the chain
+              number-of-samples: 1_000
+            8:  # id of the chain
+              number-of-samples: 1_000
+            9:  # id of the chain
+              number-of-samples: 1_000
+        4:
+          burn-in: 3000
+          chains:
+            0:  # id of the chain
+              number-of-samples: 500
+            1:  # id of the chain
+              number-of-samples: 500
+            2:  # id of the chain
+              number-of-samples: 500
+            3:  # id of the chain
+              number-of-samples: 500
+            4:  # id of the chain
+              number-of-samples: 500
+            5:  # id of the chain
+              number-of-samples: 500
+            6:  # id of the chain
+              number-of-samples: 500
+            7:  # id of the chain
+              number-of-samples: 500
+            8:  # id of the chain
+              number-of-samples: 500
+            9:  # id of the chain
+              number-of-samples: 500
+            10:  # id of the chain
+              number-of-samples: 500
+            11:  # id of the chain
+              number-of-samples: 500
+            12:  # id of the chain
+              number-of-samples: 500
+            13:  # id of the chain
+              number-of-samples: 500
+            14:  # id of the chain
+              number-of-samples: 500
+            15:  # id of the chain
+              number-of-samples: 500
+            16:  # id of the chain
+              number-of-samples: 500
+            17:  # id of the chain
+              number-of-samples: 500
+            18:  # id of the chain
+              number-of-samples: 500
+            19:  # id of the chain
+              number-of-samples: 500
+        8:
+          burn-in: 25_000
+          chains:
+            0:  # id of the chain
+              number-of-samples: 40
+            1:  # id of the chain
+              number-of-samples: 40
+            2:  # id of the chain
+              number-of-samples: 40
+            3:  # id of the chain
+              number-of-samples: 40
+            4:  # id of the chain
+              number-of-samples: 40
+            5:  # id of the chain
+              number-of-samples: 40
+            6:  # id of the chain
+              number-of-samples: 40
+            7:  # id of the chain
+              number-of-samples: 40
+            8:  # id of the chain
+              number-of-samples: 40
+            9:  # id of the chain
+              number-of-samples: 40
+            10:  # id of the chain
+              number-of-samples: 40
+            11:  # id of the chain
+              number-of-samples: 40
+            12:  # id of the chain
+              number-of-samples: 40
+            13:  # id of the chain
+              number-of-samples: 40
+            14:  # id of the chain
+              number-of-samples: 40
+            15:  # id of the chain
+              number-of-samples: 40
+            16:  # id of the chain
+              number-of-samples: 40
+            17:  # id of the chain
+              number-of-samples: 40
+            18:  # id of the chain
+              number-of-samples: 40
+            19:  # id of the chain
+              number-of-samples: 40
+            20:  # id of the chain
+              number-of-samples: 40
+            21:  # id of the chain
+              number-of-samples: 40
+            22:  # id of the chain
+              number-of-samples: 40
+            23:  # id of the chain
+              number-of-samples: 40
+            24:  # id of the chain
+              number-of-samples: 40
+            25:  # id of the chain
+              number-of-samples: 40
+            26:  # id of the chain
+              number-of-samples: 40
+            27:  # id of the chain
+              number-of-samples: 40
+            28:  # id of the chain
+              number-of-samples: 40
+            29:  # id of the chain
+              number-of-samples: 40
+            30:  # id of the chain
+              number-of-samples: 40
+            31:  # id of the chain
+              number-of-samples: 40
+            32:  # id of the chain
+              number-of-samples: 40
+            33:  # id of the chain
+              number-of-samples: 40
+            34:  # id of the chain
+              number-of-samples: 40
+            35:  # id of the chain
+              number-of-samples: 40
+            36:  # id of the chain
+              number-of-samples: 40
+            37:  # id of the chain
+              number-of-samples: 40
+            38:  # id of the chain
+              number-of-samples: 40
+            39:  # id of the chain
+              number-of-samples: 40
+            40:  # id of the chain
+              number-of-samples: 40
+            41:  # id of the chain
+              number-of-samples: 40
+            42:  # id of the chain
+              number-of-samples: 40
+            43:  # id of the chain
+              number-of-samples: 40
+            44:  # id of the chain
+              number-of-samples: 40
+            45:  # id of the chain
+              number-of-samples: 40
+            46:  # id of the chain
+              number-of-samples: 40
+            47:  # id of the chain
+              number-of-samples: 40
+            48:  # id of the chain
+              number-of-samples: 40
+            49:  # id of the chain
+              number-of-samples: 40
+            50:  # id of the chain
+              number-of-samples: 40
+            51:  # id of the chain
+              number-of-samples: 40
+            52:  # id of the chain
+              number-of-samples: 40
+            53:  # id of the chain
+              number-of-samples: 40
+            54:  # id of the chain
+              number-of-samples: 40
+            55:  # id of the chain
+              number-of-samples: 40
+            56:  # id of the chain
+              number-of-samples: 40
+            57:  # id of the chain
+              number-of-samples: 40
+            58:  # id of the chain
+              number-of-samples: 40
+            59:  # id of the chain
+              number-of-samples: 40
+            60:  # id of the chain
+              number-of-samples: 40
+            61:  # id of the chain
+              number-of-samples: 40
+            62:  # id of the chain
+              number-of-samples: 40
+            63:  # id of the chain
+              number-of-samples: 40
+            64:  # id of the chain
+              number-of-samples: 40
+            65:  # id of the chain
+              number-of-samples: 40
+            66:  # id of the chain
+              number-of-samples: 40
+            67:  # id of the chain
+              number-of-samples: 40
+            68:  # id of the chain
+              number-of-samples: 40
+            69:  # id of the chain
+              number-of-samples: 40
+            70:  # id of the chain
+              number-of-samples: 40
+            71:  # id of the chain
+              number-of-samples: 40
+            72:  # id of the chain
+              number-of-samples: 40
+            73:  # id of the chain
+              number-of-samples: 40
+            74:  # id of the chain
+              number-of-samples: 40
+            75:  # id of the chain
+              number-of-samples: 40
+            76:  # id of the chain
+              number-of-samples: 40
+            77:  # id of the chain
+              number-of-samples: 40
+            78:  # id of the chain
+              number-of-samples: 40
+            79:  # id of the chain
+              number-of-samples: 40
+            80:  # id of the chain
+              number-of-samples: 40
+            81:  # id of the chain
+              number-of-samples: 40
+            82:  # id of the chain
+              number-of-samples: 40
+            83:  # id of the chain
+              number-of-samples: 40
+            84:  # id of the chain
+              number-of-samples: 40
+            85:  # id of the chain
+              number-of-samples: 40
+            86:  # id of the chain
+              number-of-samples: 40
+            87:  # id of the chain
+              number-of-samples: 40
+            88:  # id of the chain
+              number-of-samples: 40
+            89:  # id of the chain
+              number-of-samples: 40
+            90:  # id of the chain
+              number-of-samples: 40
+            91:  # id of the chain
+              number-of-samples: 40
+            92:  # id of the chain
+              number-of-samples: 40
+            93:  # id of the chain
+              number-of-samples: 40
+            94:  # id of the chain
+              number-of-samples: 40
+            95:  # id of the chain
+              number-of-samples: 40
+            96:  # id of the chain
+              number-of-samples: 40
+            97:  # id of the chain
+              number-of-samples: 40
+            98:  # id of the chain
+              number-of-samples: 40
+            99:  # id of the chain
+              number-of-samples: 40
+            100:  # id of the chain
+              number-of-samples: 40
+            101:  # id of the chain
+              number-of-samples: 40
+            102:  # id of the chain
+              number-of-samples: 40
+            103:  # id of the chain
+              number-of-samples: 40
+            104:  # id of the chain
+              number-of-samples: 40
+            105:  # id of the chain
+              number-of-samples: 40
+            106:  # id of the chain
+              number-of-samples: 40
+            107:  # id of the chain
+              number-of-samples: 40
+            108:  # id of the chain
+              number-of-samples: 40
+            109:  # id of the chain
+              number-of-samples: 40
+            110:  # id of the chain
+              number-of-samples: 40
+            111:  # id of the chain
+              number-of-samples: 40
+            112:  # id of the chain
+              number-of-samples: 40
+            113:  # id of the chain
+              number-of-samples: 40
+            114:  # id of the chain
+              number-of-samples: 40
+            115:  # id of the chain
+              number-of-samples: 40
+            116:  # id of the chain
+              number-of-samples: 40
+            117:  # id of the chain
+              number-of-samples: 40
+            118:  # id of the chain
+              number-of-samples: 40
+            119:  # id of the chain
+              number-of-samples: 40
+            120:  # id of the chain
+              number-of-samples: 40
+            121:  # id of the chain
+              number-of-samples: 40
+            122:  # id of the chain
+              number-of-samples: 40
+            123:  # id of the chain
+              number-of-samples: 40
+            124:  # id of the chain
+              number-of-samples: 40
+            125:  # id of the chain
+              number-of-samples: 40
+            126:  # id of the chain
+              number-of-samples: 40
+            127:  # id of the chain
+              number-of-samples: 40
+            128:  # id of the chain
+              number-of-samples: 40
+            129:  # id of the chain
+              number-of-samples: 40
+            130:  # id of the chain
+              number-of-samples: 40
+            131:  # id of the chain
+              number-of-samples: 40
+            132:  # id of the chain
+              number-of-samples: 40
+            133:  # id of the chain
+              number-of-samples: 40
+            134:  # id of the chain
+              number-of-samples: 40
+            135:  # id of the chain
+              number-of-samples: 40
+            136:  # id of the chain
+              number-of-samples: 40
+            137:  # id of the chain
+              number-of-samples: 40
+            138:  # id of the chain
+              number-of-samples: 40
+            139:  # id of the chain
+              number-of-samples: 40
+            140:  # id of the chain
+              number-of-samples: 40
+            141:  # id of the chain
+              number-of-samples: 40
+            142:  # id of the chain
+              number-of-samples: 40
+            143:  # id of the chain
+              number-of-samples: 40
+            144:  # id of the chain
+              number-of-samples: 40
+            145:  # id of the chain
+              number-of-samples: 40
+            146:  # id of the chain
+              number-of-samples: 40
+            147:  # id of the chain
+              number-of-samples: 40
+            148:  # id of the chain
+              number-of-samples: 40
+            149:  # id of the chain
+              number-of-samples: 40
+            150:  # id of the chain
+              number-of-samples: 40
+            151:  # id of the chain
+              number-of-samples: 40
+            152:  # id of the chain
+              number-of-samples: 40
+            153:  # id of the chain
+              number-of-samples: 40
+            154:  # id of the chain
+              number-of-samples: 40
+            155:  # id of the chain
+              number-of-samples: 40
+            156:  # id of the chain
+              number-of-samples: 40
+            157:  # id of the chain
+              number-of-samples: 40
+            158:  # id of the chain
+              number-of-samples: 40
+            159:  # id of the chain
+              number-of-samples: 40
+            160:  # id of the chain
+              number-of-samples: 40
+            161:  # id of the chain
+              number-of-samples: 40
+            162:  # id of the chain
+              number-of-samples: 40
+            163:  # id of the chain
+              number-of-samples: 40
+            164:  # id of the chain
+              number-of-samples: 40
+            165:  # id of the chain
+              number-of-samples: 40
+            166:  # id of the chain
+              number-of-samples: 40
+            167:  # id of the chain
+              number-of-samples: 40
+            168:  # id of the chain
+              number-of-samples: 40
+            169:  # id of the chain
+              number-of-samples: 40
+            170:  # id of the chain
+              number-of-samples: 40
+            171:  # id of the chain
+              number-of-samples: 40
+            172:  # id of the chain
+              number-of-samples: 40
+            173:  # id of the chain
+              number-of-samples: 40
+            174:  # id of the chain
+              number-of-samples: 40
+            175:  # id of the chain
+              number-of-samples: 40
+            176:  # id of the chain
+              number-of-samples: 40
+            177:  # id of the chain
+              number-of-samples: 40
+            178:  # id of the chain
+              number-of-samples: 40
+            179:  # id of the chain
+              number-of-samples: 40
+            180:  # id of the chain
+              number-of-samples: 40
+            181:  # id of the chain
+              number-of-samples: 40
+            182:  # id of the chain
+              number-of-samples: 40
+            183:  # id of the chain
+              number-of-samples: 40
+            184:  # id of the chain
+              number-of-samples: 40
+            185:  # id of the chain
+              number-of-samples: 40
+            186:  # id of the chain
+              number-of-samples: 40
+            187:  # id of the chain
+              number-of-samples: 40
+            188:  # id of the chain
+              number-of-samples: 40
+            189:  # id of the chain
+              number-of-samples: 40
+            190:  # id of the chain
+              number-of-samples: 40
+            191:  # id of the chain
+              number-of-samples: 40
+            192:  # id of the chain
+              number-of-samples: 40
+            193:  # id of the chain
+              number-of-samples: 40
+            194:  # id of the chain
+              number-of-samples: 40
+            195:  # id of the chain
+              number-of-samples: 40
+            196:  # id of the chain
+              number-of-samples: 40
+            197:  # id of the chain
+              number-of-samples: 40
+            198:  # id of the chain
+              number-of-samples: 40
+            199:  # id of the chain
+              number-of-samples: 40
+            200:  # id of the chain
+              number-of-samples: 40
+            201:  # id of the chain
+              number-of-samples: 40
+            202:  # id of the chain
+              number-of-samples: 40
+            203:  # id of the chain
+              number-of-samples: 40
+            204:  # id of the chain
+              number-of-samples: 40
+            205:  # id of the chain
+              number-of-samples: 40
+            206:  # id of the chain
+              number-of-samples: 40
+            207:  # id of the chain
+              number-of-samples: 40
+            208:  # id of the chain
+              number-of-samples: 40
+            209:  # id of the chain
+              number-of-samples: 40
+            210:  # id of the chain
+              number-of-samples: 40
+            211:  # id of the chain
+              number-of-samples: 40
+            212:  # id of the chain
+              number-of-samples: 40
+            213:  # id of the chain
+              number-of-samples: 40
+            214:  # id of the chain
+              number-of-samples: 40
+            215:  # id of the chain
+              number-of-samples: 40
+            216:  # id of the chain
+              number-of-samples: 40
+            217:  # id of the chain
+              number-of-samples: 40
+            218:  # id of the chain
+              number-of-samples: 40
+            219:  # id of the chain
+              number-of-samples: 40
+            220:  # id of the chain
+              number-of-samples: 40
+            221:  # id of the chain
+              number-of-samples: 40
+            222:  # id of the chain
+              number-of-samples: 40
+            223:  # id of the chain
+              number-of-samples: 40
+            224:  # id of the chain
+              number-of-samples: 40
+            225:  # id of the chain
+              number-of-samples: 40
+            226:  # id of the chain
+              number-of-samples: 40
+            227:  # id of the chain
+              number-of-samples: 40
+            228:  # id of the chain
+              number-of-samples: 40
+            229:  # id of the chain
+              number-of-samples: 40
+            230:  # id of the chain
+              number-of-samples: 40
+            231:  # id of the chain
+              number-of-samples: 40
+            232:  # id of the chain
+              number-of-samples: 40
+            233:  # id of the chain
+              number-of-samples: 40
+            234:  # id of the chain
+              number-of-samples: 40
+            235:  # id of the chain
+              number-of-samples: 40
+            236:  # id of the chain
+              number-of-samples: 40
+            237:  # id of the chain
+              number-of-samples: 40
+            238:  # id of the chain
+              number-of-samples: 40
+            239:  # id of the chain
+              number-of-samples: 40
+            240:  # id of the chain
+              number-of-samples: 40
+            241:  # id of the chain
+              number-of-samples: 40
+            242:  # id of the chain
+              number-of-samples: 40
+            243:  # id of the chain
+              number-of-samples: 40
+            244:  # id of the chain
+              number-of-samples: 40
+            245:  # id of the chain
+              number-of-samples: 40
+            246:  # id of the chain
+              number-of-samples: 40
+            247:  # id of the chain
+              number-of-samples: 40
+            248:  # id of the chain
+              number-of-samples: 40
+            249:  # id of the chain
+              number-of-samples: 40
+      ccm:
+        2:  # order of the swaps
+          burn-in: 400
+          chains:
+            0:  # id of the chain
+              number-of-samples: 1_000
+            1:  # id of the chain
+              number-of-samples: 1_000
+            2:  # id of the chain
+              number-of-samples: 1_000
+            3:  # id of the chain
+              number-of-samples: 1_000
+            4:  # id of the chain
+              number-of-samples: 1_000
+            5:  # id of the chain
+              number-of-samples: 1_000
+            6:  # id of the chain
+              number-of-samples: 1_000
+            7:  # id of the chain
+              number-of-samples: 1_000
+            8:  # id of the chain
+              number-of-samples: 1_000
+            9:  # id of the chain
+              number-of-samples: 1_000

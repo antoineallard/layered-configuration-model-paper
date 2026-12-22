@@ -1,0 +1,1279 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+
+  <!-- property keys -->
+  <key id="key0" for="node" attr.name="_pos" attr.type="vector_float" />
+  <key id="key1" for="graph" attr.name="citation" attr.type="string" />
+  <key id="key2" for="graph" attr.name="description" attr.type="string" />
+  <key id="key3" for="graph" attr.name="konect_meta" attr.type="string" />
+  <key id="key4" for="graph" attr.name="konect_readme" attr.type="string" />
+  <key id="key5" for="graph" attr.name="name" attr.type="string" />
+  <key id="key6" for="graph" attr.name="tags" attr.type="vector_string" />
+  <key id="key7" for="graph" attr.name="url" attr.type="string" />
+  <key id="key8" for="edge" attr.name="weight" attr.type="short" />
+
+  <graph id="G" edgedefault="undirected" parse.nodeids="canonical" parse.edgeids="canonical" parse.order="nodesfirst">
+
+   <!-- graph properties -->
+   <data key="key1">[&apos;L. Freeman, S. Freeman, &amp; A. Michaelson, &quot;On human social intelligence.&quot; J. Social and Biological Structures 11(4), 415-425 (1988), http://www.sciencedirect.com/science/article/pii/0140175088900802&apos;]</data>
+   <data key="key2">A network of interpersonal contacts among windsurfers in southern California during the Fall of 1986. The edge weights indicate the perception of social affiliations majored by the tasks in which each individual was asked​ to sort cards with other surfer’s name in the order of closeness.</data>
+   <data key="key3">category: HumanContact
+code: MW
+name: Windsurfers
+description: Person-person contacts
+entity-names: person
+extr: moreno
+url: http://moreno.ss.uci.edu/data.html#beach
+long-description: This undirected network contains interpersonal contacts between windsurfers in southern California during the fall of 1986. A node represents a windsurfer and an edge between two windsurfers shows that there was a interpersonal contact.
+relationship-names: contact
+cite: konect:freeman1988,konect:freeman1998
+</data>
+   <data key="key4">Windsurfers network, part of the Koblenz Network Collection
+===========================================================================
+
+This directory contains the TSV and related files of the moreno_beach network: This undirected network contains interpersonal contacts between windsurfers in southern California during the fall of 1986. A node represents a windsurfer and an edge between two windsurfers shows that there was a interpersonal contact.
+
+
+More information about the network is provided here: 
+http://konect.cc/networks/moreno_beach
+
+Files: 
+    meta.moreno_beach -- Metadata about the network 
+    out.moreno_beach -- The adjacency matrix of the network in whitespace-separated values format, with one edge per line
+      The meaning of the columns in out.moreno_beach are: 
+        First column: ID of from node 
+        Second column: ID of to node
+        Third column (if present): weight or multiplicity of edge
+        Fourth column (if present):  timestamp of edges Unix time
+        Third column: edge weight
+
+
+Use the following References for citation:
+
+@MISC{konect:2017:moreno_beach,
+    title = {Windsurfers network dataset -- {KONECT}},
+    month = oct,
+    year = {2017},
+    url = {http://konect.cc/networks/moreno_beach}
+}
+
+@article{konect:freeman1998,
+	title = {Exploring Social Structure using Dynamic Three-dimensional
+                  Color Images}, 
+	author = {Freeman, Linton Clarke and Webster, Cynthia Marie and Kirke, Deirdre M.},
+	journal = {Soc. Netw.},
+	volume = {20},
+	number = {2},
+	pages = {109--118},
+	year = {1998},
+	publisher = {Elsevier},
+}
+
+@article{konect:freeman1988,
+	title = {On Human Social Intelligence},
+	author = {Freeman, Linton C. and Freeman, Sue C. and Michaelson, Alaina G.},
+	journal = {J. Soc. and Biol. Struct.},
+	volume = {11},
+	number = {4},
+	pages = {415--425},
+	year = {1988},
+}
+
+@article{konect:freeman1998,
+	title = {Exploring Social Structure using Dynamic Three-dimensional
+                  Color Images}, 
+	author = {Freeman, Linton Clarke and Webster, Cynthia Marie and Kirke, Deirdre M.},
+	journal = {Soc. Netw.},
+	volume = {20},
+	number = {2},
+	pages = {109--118},
+	year = {1998},
+	publisher = {Elsevier},
+}
+
+@article{konect:freeman1988,
+	title = {On Human Social Intelligence},
+	author = {Freeman, Linton C. and Freeman, Sue C. and Michaelson, Alaina G.},
+	journal = {J. Soc. and Biol. Struct.},
+	volume = {11},
+	number = {4},
+	pages = {415--425},
+	year = {1988},
+}
+
+
+@inproceedings{konect,
+	title = {{KONECT} -- {The} {Koblenz} {Network} {Collection}},
+	author = {Jérôme Kunegis},
+	year = {2013},
+	booktitle = {Proc. Int. Conf. on World Wide Web Companion},
+	pages = {1343--1350},
+	url = {http://dl.acm.org/citation.cfm?id=2488173},
+	url_presentation = {https://www.slideshare.net/kunegis/presentationwow},
+	url_web = {http://konect.cc/},
+	url_citations = {https://scholar.google.com/scholar?cites=7174338004474749050},
+}
+
+@inproceedings{konect,
+	title = {{KONECT} -- {The} {Koblenz} {Network} {Collection}},
+	author = {Jérôme Kunegis},
+	year = {2013},
+	booktitle = {Proc. Int. Conf. on World Wide Web Companion},
+	pages = {1343--1350},
+	url = {http://dl.acm.org/citation.cfm?id=2488173},
+	url_presentation = {https://www.slideshare.net/kunegis/presentationwow},
+	url_web = {http://konect.cc/},
+	url_citations = {https://scholar.google.com/scholar?cites=7174338004474749050},
+}
+
+
+</data>
+   <data key="key5">windsurfers</data>
+   <data key="key6">Social, Offline, Weighted</data>
+   <data key="key7">http://konect.cc/networks/moreno_beach</data>
+
+   <!-- vertices -->
+    <node id="n0">
+      <data key="key0">-8.7690828064462636, -6.9833241506333241</data>
+    </node>
+    <node id="n1">
+      <data key="key0">-8.640289022361145, -7.2757429058207341</data>
+    </node>
+    <node id="n2">
+      <data key="key0">-8.6584071182889684, -7.1811386951559868</data>
+    </node>
+    <node id="n3">
+      <data key="key0">-8.7566044611051126, -7.2728761825013324</data>
+    </node>
+    <node id="n4">
+      <data key="key0">-8.6577809489742528, -7.358842104835265</data>
+    </node>
+    <node id="n5">
+      <data key="key0">-8.7885973261317485, -7.3797792165670044</data>
+    </node>
+    <node id="n6">
+      <data key="key0">-8.4324539432443508, -6.9829217536504888</data>
+    </node>
+    <node id="n7">
+      <data key="key0">-8.5403149259261184, -7.1026025155604051</data>
+    </node>
+    <node id="n8">
+      <data key="key0">-8.3211411947275256, -7.0099419681348243</data>
+    </node>
+    <node id="n9">
+      <data key="key0">-8.5160277145525303, -7.2107995303747296</data>
+    </node>
+    <node id="n10">
+      <data key="key0">-8.4281786963611314, -7.0880812822356596</data>
+    </node>
+    <node id="n11">
+      <data key="key0">-8.6498240430068467, -7.0484712262983509</data>
+    </node>
+    <node id="n12">
+      <data key="key0">-8.6302205118959243, -6.8864802883788414</data>
+    </node>
+    <node id="n13">
+      <data key="key0">-8.8372881322550079, -7.1982405393852886</data>
+    </node>
+    <node id="n14">
+      <data key="key0">-8.9198609581958177, -7.3675502829726263</data>
+    </node>
+    <node id="n15">
+      <data key="key0">-8.5134899623046572, -6.8344621897211839</data>
+    </node>
+    <node id="n16">
+      <data key="key0">-8.7243551219274789, -7.6613123537185075</data>
+    </node>
+    <node id="n17">
+      <data key="key0">-8.5459951887530536, -7.4249832910285152</data>
+    </node>
+    <node id="n18">
+      <data key="key0">-8.5363543919994456, -7.3039549679151961</data>
+    </node>
+    <node id="n19">
+      <data key="key0">-8.6541229586224588, -7.4843073202122072</data>
+    </node>
+    <node id="n20">
+      <data key="key0">-8.5596565517929513, -7.5901984145615407</data>
+    </node>
+    <node id="n21">
+      <data key="key0">-8.7847310355243327, -7.4869001997873701</data>
+    </node>
+    <node id="n22">
+      <data key="key0">-8.4253561481998265, -7.634804037514491</data>
+    </node>
+    <node id="n23">
+      <data key="key0">-8.8836190002297961, -7.0817627746096461</data>
+    </node>
+    <node id="n24">
+      <data key="key0">-8.3750806776387758, -7.4585136556445857</data>
+    </node>
+    <node id="n25">
+      <data key="key0">-8.9671941041840917, -7.5225108590035212</data>
+    </node>
+    <node id="n26">
+      <data key="key0">-9.0891079568561359, -7.3538853905766919</data>
+    </node>
+    <node id="n27">
+      <data key="key0">-8.7466579190216489, -7.1074174175942426</data>
+    </node>
+    <node id="n28">
+      <data key="key0">-8.3674424250651693, -7.1788287017503798</data>
+    </node>
+    <node id="n29">
+      <data key="key0">-8.2214465982942038, -7.3252017438130839</data>
+    </node>
+    <node id="n30">
+      <data key="key0">-8.2813942873820459, -7.1237325255910324</data>
+    </node>
+    <node id="n31">
+      <data key="key0">-8.3540254019086913, -7.2970538390118209</data>
+    </node>
+    <node id="n32">
+      <data key="key0">-8.9359564145113044, -7.2381355269884597</data>
+    </node>
+    <node id="n33">
+      <data key="key0">-8.4103383675507555, -6.7159888049188101</data>
+    </node>
+    <node id="n34">
+      <data key="key0">-8.5345505095509111, -6.960753004091627</data>
+    </node>
+    <node id="n35">
+      <data key="key0">-8.3508124093806746, -6.9011068544719727</data>
+    </node>
+    <node id="n36">
+      <data key="key0">-8.6658417272469173, -6.7565569622085517</data>
+    </node>
+    <node id="n37">
+      <data key="key0">-8.2315834066977924, -6.9492553265630947</data>
+    </node>
+    <node id="n38">
+      <data key="key0">-8.0822402041497945, -6.8665607107822053</data>
+    </node>
+    <node id="n39">
+      <data key="key0">-7.9456459846137077, -6.9241867079995307</data>
+    </node>
+    <node id="n40">
+      <data key="key0">-8.0454758336360968, -7.0724697682087019</data>
+    </node>
+    <node id="n41">
+      <data key="key0">-8.1206606396632335, -7.1951464495703448</data>
+    </node>
+    <node id="n42">
+      <data key="key0">-8.2572307216588658, -6.766750800542165</data>
+    </node>
+
+   <!-- edges -->
+    <edge id="e0" source="n0" target="n1">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e1" source="n0" target="n2">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e2" source="n0" target="n3">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e3" source="n0" target="n4">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e4" source="n0" target="n5">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e5" source="n0" target="n6">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e6" source="n0" target="n7">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e7" source="n0" target="n8">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e8" source="n0" target="n9">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e9" source="n0" target="n10">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e10" source="n0" target="n11">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e11" source="n0" target="n12">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e12" source="n0" target="n13">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e13" source="n0" target="n14">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e14" source="n0" target="n15">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e15" source="n1" target="n2">
+      <data key="key8">47</data>
+    </edge>
+    <edge id="e16" source="n1" target="n3">
+      <data key="key8">7</data>
+    </edge>
+    <edge id="e17" source="n1" target="n4">
+      <data key="key8">29</data>
+    </edge>
+    <edge id="e18" source="n1" target="n5">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e19" source="n1" target="n6">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e20" source="n1" target="n7">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e21" source="n1" target="n9">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e22" source="n1" target="n10">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e23" source="n1" target="n11">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e24" source="n1" target="n13">
+      <data key="key8">11</data>
+    </edge>
+    <edge id="e25" source="n1" target="n14">
+      <data key="key8">7</data>
+    </edge>
+    <edge id="e26" source="n1" target="n16">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e27" source="n1" target="n17">
+      <data key="key8">12</data>
+    </edge>
+    <edge id="e28" source="n1" target="n18">
+      <data key="key8">17</data>
+    </edge>
+    <edge id="e29" source="n1" target="n19">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e30" source="n1" target="n20">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e31" source="n1" target="n21">
+      <data key="key8">8</data>
+    </edge>
+    <edge id="e32" source="n1" target="n23">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e33" source="n1" target="n26">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e34" source="n1" target="n27">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e35" source="n1" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e36" source="n1" target="n29">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e37" source="n1" target="n30">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e38" source="n1" target="n31">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e39" source="n1" target="n32">
+      <data key="key8">8</data>
+    </edge>
+    <edge id="e40" source="n2" target="n3">
+      <data key="key8">17</data>
+    </edge>
+    <edge id="e41" source="n2" target="n4">
+      <data key="key8">38</data>
+    </edge>
+    <edge id="e42" source="n2" target="n5">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e43" source="n2" target="n6">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e44" source="n2" target="n7">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e45" source="n2" target="n8">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e46" source="n2" target="n9">
+      <data key="key8">8</data>
+    </edge>
+    <edge id="e47" source="n2" target="n10">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e48" source="n2" target="n11">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e49" source="n2" target="n13">
+      <data key="key8">18</data>
+    </edge>
+    <edge id="e50" source="n2" target="n14">
+      <data key="key8">10</data>
+    </edge>
+    <edge id="e51" source="n2" target="n15">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e52" source="n2" target="n16">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e53" source="n2" target="n17">
+      <data key="key8">10</data>
+    </edge>
+    <edge id="e54" source="n2" target="n18">
+      <data key="key8">28</data>
+    </edge>
+    <edge id="e55" source="n2" target="n19">
+      <data key="key8">17</data>
+    </edge>
+    <edge id="e56" source="n2" target="n20">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e57" source="n2" target="n21">
+      <data key="key8">16</data>
+    </edge>
+    <edge id="e58" source="n2" target="n22">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e59" source="n2" target="n23">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e60" source="n2" target="n25">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e61" source="n2" target="n26">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e62" source="n2" target="n27">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e63" source="n2" target="n31">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e64" source="n2" target="n32">
+      <data key="key8">17</data>
+    </edge>
+    <edge id="e65" source="n2" target="n33">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e66" source="n2" target="n34">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e67" source="n2" target="n35">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e68" source="n2" target="n36">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e69" source="n3" target="n4">
+      <data key="key8">14</data>
+    </edge>
+    <edge id="e70" source="n3" target="n5">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e71" source="n3" target="n9">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e72" source="n3" target="n12">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e73" source="n3" target="n13">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e74" source="n3" target="n14">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e75" source="n3" target="n16">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e76" source="n3" target="n17">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e77" source="n3" target="n18">
+      <data key="key8">15</data>
+    </edge>
+    <edge id="e78" source="n3" target="n19">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e79" source="n3" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e80" source="n3" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e81" source="n3" target="n32">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e82" source="n3" target="n34">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e83" source="n4" target="n5">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e84" source="n4" target="n7">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e85" source="n4" target="n9">
+      <data key="key8">13</data>
+    </edge>
+    <edge id="e86" source="n4" target="n10">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e87" source="n4" target="n11">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e88" source="n4" target="n13">
+      <data key="key8">7</data>
+    </edge>
+    <edge id="e89" source="n4" target="n14">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e90" source="n4" target="n17">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e91" source="n4" target="n18">
+      <data key="key8">20</data>
+    </edge>
+    <edge id="e92" source="n4" target="n19">
+      <data key="key8">8</data>
+    </edge>
+    <edge id="e93" source="n4" target="n21">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e94" source="n4" target="n22">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e95" source="n4" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e96" source="n4" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e97" source="n4" target="n26">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e98" source="n4" target="n27">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e99" source="n4" target="n28">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e100" source="n4" target="n29">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e101" source="n4" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e102" source="n4" target="n32">
+      <data key="key8">16</data>
+    </edge>
+    <edge id="e103" source="n4" target="n34">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e104" source="n5" target="n9">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e105" source="n5" target="n14">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e106" source="n5" target="n18">
+      <data key="key8">7</data>
+    </edge>
+    <edge id="e107" source="n5" target="n19">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e108" source="n5" target="n20">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e109" source="n5" target="n30">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e110" source="n6" target="n7">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e111" source="n6" target="n8">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e112" source="n6" target="n9">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e113" source="n6" target="n10">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e114" source="n6" target="n11">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e115" source="n6" target="n12">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e116" source="n6" target="n15">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e117" source="n6" target="n18">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e118" source="n6" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e119" source="n6" target="n27">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e120" source="n6" target="n28">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e121" source="n6" target="n29">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e122" source="n6" target="n30">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e123" source="n6" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e124" source="n6" target="n33">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e125" source="n6" target="n34">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e126" source="n6" target="n35">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e127" source="n6" target="n36">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e128" source="n6" target="n37">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e129" source="n6" target="n38">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e130" source="n6" target="n40">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e131" source="n6" target="n41">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e132" source="n6" target="n42">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e133" source="n7" target="n8">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e134" source="n7" target="n9">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e135" source="n7" target="n10">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e136" source="n7" target="n11">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e137" source="n7" target="n13">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e138" source="n7" target="n15">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e139" source="n7" target="n17">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e140" source="n7" target="n18">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e141" source="n7" target="n21">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e142" source="n7" target="n24">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e143" source="n7" target="n27">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e144" source="n7" target="n31">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e145" source="n7" target="n34">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e146" source="n7" target="n35">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e147" source="n7" target="n37">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e148" source="n7" target="n42">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e149" source="n8" target="n9">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e150" source="n8" target="n10">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e151" source="n8" target="n11">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e152" source="n8" target="n12">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e153" source="n8" target="n15">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e154" source="n8" target="n27">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e155" source="n8" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e156" source="n8" target="n29">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e157" source="n8" target="n30">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e158" source="n8" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e159" source="n8" target="n33">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e160" source="n8" target="n34">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e161" source="n8" target="n35">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e162" source="n8" target="n37">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e163" source="n8" target="n38">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e164" source="n8" target="n39">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e165" source="n8" target="n40">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e166" source="n8" target="n41">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e167" source="n8" target="n42">
+      <data key="key8">7</data>
+    </edge>
+    <edge id="e168" source="n9" target="n10">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e169" source="n9" target="n11">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e170" source="n9" target="n13">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e171" source="n9" target="n14">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e172" source="n9" target="n15">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e173" source="n9" target="n18">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e174" source="n9" target="n19">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e175" source="n9" target="n21">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e176" source="n9" target="n22">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e177" source="n9" target="n27">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e178" source="n9" target="n28">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e179" source="n9" target="n29">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e180" source="n9" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e181" source="n9" target="n34">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e182" source="n9" target="n35">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e183" source="n9" target="n37">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e184" source="n10" target="n11">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e185" source="n10" target="n12">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e186" source="n10" target="n13">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e187" source="n10" target="n15">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e188" source="n10" target="n20">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e189" source="n10" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e190" source="n10" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e191" source="n10" target="n29">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e192" source="n10" target="n31">
+      <data key="key8">8</data>
+    </edge>
+    <edge id="e193" source="n10" target="n33">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e194" source="n10" target="n34">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e195" source="n10" target="n35">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e196" source="n10" target="n36">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e197" source="n10" target="n37">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e198" source="n10" target="n39">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e199" source="n10" target="n42">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e200" source="n11" target="n12">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e201" source="n11" target="n13">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e202" source="n11" target="n15">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e203" source="n11" target="n17">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e204" source="n11" target="n18">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e205" source="n11" target="n21">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e206" source="n11" target="n32">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e207" source="n11" target="n37">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e208" source="n12" target="n15">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e209" source="n12" target="n17">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e210" source="n12" target="n27">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e211" source="n12" target="n34">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e212" source="n12" target="n35">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e213" source="n12" target="n37">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e214" source="n12" target="n42">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e215" source="n13" target="n14">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e216" source="n13" target="n17">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e217" source="n13" target="n18">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e218" source="n13" target="n19">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e219" source="n13" target="n21">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e220" source="n13" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e221" source="n13" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e222" source="n13" target="n26">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e223" source="n13" target="n27">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e224" source="n13" target="n32">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e225" source="n13" target="n36">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e226" source="n14" target="n18">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e227" source="n14" target="n19">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e228" source="n14" target="n21">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e229" source="n14" target="n32">
+      <data key="key8">7</data>
+    </edge>
+    <edge id="e230" source="n15" target="n18">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e231" source="n15" target="n27">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e232" source="n15" target="n34">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e233" source="n15" target="n35">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e234" source="n15" target="n37">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e235" source="n15" target="n42">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e236" source="n16" target="n17">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e237" source="n16" target="n18">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e238" source="n16" target="n19">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e239" source="n16" target="n20">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e240" source="n17" target="n18">
+      <data key="key8">18</data>
+    </edge>
+    <edge id="e241" source="n17" target="n19">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e242" source="n17" target="n21">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e243" source="n17" target="n22">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e244" source="n17" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e245" source="n17" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e246" source="n18" target="n19">
+      <data key="key8">9</data>
+    </edge>
+    <edge id="e247" source="n18" target="n20">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e248" source="n18" target="n21">
+      <data key="key8">7</data>
+    </edge>
+    <edge id="e249" source="n18" target="n22">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e250" source="n18" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e251" source="n18" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e252" source="n18" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e253" source="n18" target="n29">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e254" source="n18" target="n30">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e255" source="n18" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e256" source="n18" target="n32">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e257" source="n18" target="n34">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e258" source="n18" target="n35">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e259" source="n18" target="n37">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e260" source="n19" target="n20">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e261" source="n19" target="n21">
+      <data key="key8">7</data>
+    </edge>
+    <edge id="e262" source="n19" target="n25">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e263" source="n19" target="n27">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e264" source="n19" target="n28">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e265" source="n19" target="n32">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e266" source="n19" target="n41">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e267" source="n20" target="n21">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e268" source="n20" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e269" source="n21" target="n22">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e270" source="n21" target="n25">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e271" source="n21" target="n26">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e272" source="n21" target="n27">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e273" source="n21" target="n32">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e274" source="n23" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e275" source="n24" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e276" source="n25" target="n26">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e277" source="n25" target="n27">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e278" source="n26" target="n32">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e279" source="n27" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e280" source="n28" target="n29">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e281" source="n28" target="n30">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e282" source="n28" target="n31">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e283" source="n28" target="n34">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e284" source="n28" target="n35">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e285" source="n28" target="n36">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e286" source="n28" target="n37">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e287" source="n28" target="n38">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e288" source="n28" target="n40">
+      <data key="key8">5</data>
+    </edge>
+    <edge id="e289" source="n28" target="n41">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e290" source="n29" target="n30">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e291" source="n29" target="n31">
+      <data key="key8">9</data>
+    </edge>
+    <edge id="e292" source="n29" target="n40">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e293" source="n29" target="n41">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e294" source="n30" target="n31">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e295" source="n30" target="n32">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e296" source="n30" target="n33">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e297" source="n30" target="n34">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e298" source="n30" target="n35">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e299" source="n30" target="n37">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e300" source="n30" target="n38">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e301" source="n30" target="n40">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e302" source="n30" target="n41">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e303" source="n30" target="n42">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e304" source="n31" target="n34">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e305" source="n31" target="n35">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e306" source="n31" target="n40">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e307" source="n31" target="n41">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e308" source="n33" target="n34">
+      <data key="key8">9</data>
+    </edge>
+    <edge id="e309" source="n33" target="n35">
+      <data key="key8">8</data>
+    </edge>
+    <edge id="e310" source="n33" target="n36">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e311" source="n33" target="n37">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e312" source="n33" target="n42">
+      <data key="key8">6</data>
+    </edge>
+    <edge id="e313" source="n34" target="n35">
+      <data key="key8">22</data>
+    </edge>
+    <edge id="e314" source="n34" target="n36">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e315" source="n34" target="n37">
+      <data key="key8">15</data>
+    </edge>
+    <edge id="e316" source="n34" target="n42">
+      <data key="key8">12</data>
+    </edge>
+    <edge id="e317" source="n35" target="n36">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e318" source="n35" target="n37">
+      <data key="key8">13</data>
+    </edge>
+    <edge id="e319" source="n35" target="n38">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e320" source="n35" target="n40">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e321" source="n35" target="n41">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e322" source="n35" target="n42">
+      <data key="key8">10</data>
+    </edge>
+    <edge id="e323" source="n37" target="n38">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e324" source="n37" target="n39">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e325" source="n37" target="n40">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e326" source="n37" target="n41">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e327" source="n37" target="n42">
+      <data key="key8">17</data>
+    </edge>
+    <edge id="e328" source="n38" target="n39">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e329" source="n38" target="n40">
+      <data key="key8">4</data>
+    </edge>
+    <edge id="e330" source="n38" target="n41">
+      <data key="key8">3</data>
+    </edge>
+    <edge id="e331" source="n38" target="n42">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e332" source="n39" target="n40">
+      <data key="key8">2</data>
+    </edge>
+    <edge id="e333" source="n39" target="n41">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e334" source="n39" target="n42">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="e335" source="n40" target="n41">
+      <data key="key8">4</data>
+    </edge>
+
+  </graph>
+</graphml>

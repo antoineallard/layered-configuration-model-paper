@@ -1,0 +1,985 @@
+name: dutch_school_2
+valid: true
+mixing-times:
+  simulations:
+    models:
+      cm:
+        2:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.1
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            20:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            21:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            22:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            23:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            24:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+      ccm:
+        2:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.1
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+      lcm:
+        2:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.5
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            20:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            21:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            22:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            23:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            24:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+        3:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.1
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            20:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            21:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            22:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            23:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            24:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+        4:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.5
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.5
+        8:
+          chains:
+            0:
+              number-of-iterations: 50000
+              fraction-to-shuffle: 0.1
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.1
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            20:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            21:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            22:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            23:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            24:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            25:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            26:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            27:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            28:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            29:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            30:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            31:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            32:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            33:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            34:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            35:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            36:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            37:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            38:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            39:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            40:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            41:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            42:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            43:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            44:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            45:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            46:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            47:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            48:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            49:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            50:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            51:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            52:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            53:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            54:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            55:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            56:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            57:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            58:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            59:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            60:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            61:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            62:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            63:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            64:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            65:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            66:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            67:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            68:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            69:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            70:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            71:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            72:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            73:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            74:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+        12:
+          chains:
+            0:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            1:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            2:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            3:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            4:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            5:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            6:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            7:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            8:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            9:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            10:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            11:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            12:
+             number-of-iterations: 10000
+             fraction-to-shuffle: 0.1
+            13:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            14:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            15:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            16:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            17:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            18:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            19:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            20:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            21:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            22:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            23:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            24:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 0.1
+            25:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            26:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            27:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            28:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            29:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            30:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            31:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            32:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            33:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            34:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            35:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            36:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            37:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            38:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            39:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            40:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            41:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            42:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            43:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            44:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            45:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            46:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            47:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            48:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            49:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 10
+            50:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            51:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            52:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            53:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            54:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            55:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            56:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            57:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            58:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            59:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            60:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            61:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            62:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            63:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            64:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            65:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            66:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            67:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            68:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            69:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            70:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            71:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            72:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            73:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+            74:
+              number-of-iterations: 10000
+              fraction-to-shuffle: 100
+  figures:
+    assortativity-each-model-all-chains:
+      models:
+        cm:
+          2:
+            color-id: 0
+            plot-right-limit: 500
+            burn-in: 150
+            individual-chains: ["00"]
+        lcm:
+          2:
+            color-id: 1
+            plot-right-limit: 5000
+            burn-in: 4500
+            individual-chains: ["00"]
+          3:
+            color-id: 2
+            plot-right-limit: 1000
+            burn-in: 800
+            individual-chains: ["00"]
+          4:
+            color-id: 3
+            plot-right-limit: 5_000
+            burn-in: 4000
+            individual-chains: ["00"]
+          8:
+            color-id: 6
+            plot-right-limit: 100_000
+            burn-in: 95_000
+            individual-chains: ["72"]
+          12:
+            color-id: 8
+            plot-right-limit: 1_000_000
+            burn-in: 900_000
+            individual-chains: ["72"]
+    largest-eigenval-each-model-all-chains:
+      models:
+        ccm:
+          2:
+            color-id: 0
+            plot-right-limit: 1000
+            burn-in: 400
+            individual-chains: ["00"]
+
+generating-samples:
+  simulations:
+    models:
+      cm:
+        2:  # order of the swaps
+          burn-in: 80
+          chains:
+            0:  # id of the chain
+              number-of-samples: 2_000
+            1:  # id of the chain
+              number-of-samples: 2_000
+            2:  # id of the chain
+              number-of-samples: 2_000
+            3:  # id of the chain
+              number-of-samples: 2_000
+            4:  # id of the chain
+              number-of-samples: 2_000
+      lcm:
+        2:  # order of the swaps
+          burn-in: 4500
+          chains:
+            0:  # id of the chain
+              number-of-samples: 2_000
+            1:  # id of the chain
+              number-of-samples: 2_000
+            2:  # id of the chain
+              number-of-samples: 2_000
+            3:  # id of the chain
+              number-of-samples: 2_000
+            4:  # id of the chain
+              number-of-samples: 2_000
+        3:
+          burn-in: 800
+          chains:
+            0:  # id of the chain
+              number-of-samples: 2_000
+            1:  # id of the chain
+              number-of-samples: 2_000
+            2:  # id of the chain
+              number-of-samples: 2_000
+            3:  # id of the chain
+              number-of-samples: 2_000
+            4:  # id of the chain
+              number-of-samples: 2_000
+        4:
+          burn-in: 4000
+          chains:
+            0:  # id of the chain
+              number-of-samples: 2_000
+            1:  # id of the chain
+              number-of-samples: 2_000
+            2:  # id of the chain
+              number-of-samples: 2_000
+            3:  # id of the chain
+              number-of-samples: 2_000
+            4:  # id of the chain
+              number-of-samples: 2_000
+        8:
+          burn-in: 20_000
+          chains:
+            0:  # id of the chain
+              number-of-samples: 500
+            1:  # id of the chain
+              number-of-samples: 500
+            2:  # id of the chain
+              number-of-samples: 500
+            3:  # id of the chain
+              number-of-samples: 500
+            4:  # id of the chain
+              number-of-samples: 500
+            5:  # id of the chain
+              number-of-samples: 500
+            6:  # id of the chain
+              number-of-samples: 500
+            7:  # id of the chain
+              number-of-samples: 500
+            8:  # id of the chain
+              number-of-samples: 500
+            9:  # id of the chain
+              number-of-samples: 500
+            10:  # id of the chain
+              number-of-samples: 500
+            11:  # id of the chain
+              number-of-samples: 500
+            12:  # id of the chain
+              number-of-samples: 500
+            13:  # id of the chain
+              number-of-samples: 500
+            14:  # id of the chain
+              number-of-samples: 500
+            15:  # id of the chain
+              number-of-samples: 500
+            16:  # id of the chain
+              number-of-samples: 500
+            17:  # id of the chain
+              number-of-samples: 500
+            18:  # id of the chain
+              number-of-samples: 500
+            19:  # id of the chain
+              number-of-samples: 500
+      ccm:
+        2:  # order of the swaps
+          burn-in: 400
+          chains:
+            0:  # id of the chain
+              number-of-samples: 1_000
+            1:  # id of the chain
+              number-of-samples: 1_000
+            2:  # id of the chain
+              number-of-samples: 1_000
+            3:  # id of the chain
+              number-of-samples: 1_000
+            4:  # id of the chain
+              number-of-samples: 1_000
+            5:  # id of the chain
+              number-of-samples: 1_000
+            6:  # id of the chain
+              number-of-samples: 1_000
+            7:  # id of the chain
+              number-of-samples: 1_000
+            8:  # id of the chain
+              number-of-samples: 1_000
+            9:  # id of the chain
+              number-of-samples: 1_000

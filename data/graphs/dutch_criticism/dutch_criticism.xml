@@ -1,0 +1,557 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+
+  <!-- property keys -->
+  <key id="key0" for="node" attr.name="_pos" attr.type="vector_float" />
+  <key id="key1" for="graph" attr.name="citation" attr.type="string" />
+  <key id="key2" for="graph" attr.name="description" attr.type="string" />
+  <key id="key3" for="node" attr.name="id" attr.type="string" />
+  <key id="key4" for="node" attr.name="name" attr.type="string" />
+  <key id="key5" for="graph" attr.name="name" attr.type="string" />
+  <key id="key6" for="graph" attr.name="tags" attr.type="vector_string" />
+  <key id="key7" for="graph" attr.name="url" attr.type="string" />
+  <key id="key8" for="edge" attr.name="weight" attr.type="boolean" />
+  <key id="key9" for="node" attr.name="x" attr.type="double" />
+  <key id="key10" for="node" attr.name="y" attr.type="double" />
+  <key id="key11" for="node" attr.name="z" attr.type="double" />
+
+  <graph id="G" edgedefault="undirected" parse.nodeids="free" parse.edgeids="free" parse.order="nodesfirst">
+
+   <!-- graph properties -->
+   <data key="key1">[&apos;W. De Nooy, &quot;A literary playground: Literary criticism and balance theory.&quot; Poetics 26 (5-6), 385-404 (1999)., http://www.sciencedirect.com/science/article/pii/S0304422X99000091&apos;]</data>
+   <data key="key2">A network of criticisms among Dutch literary authors in 1976. The directed edge (i,j) denotes that an author i passed judgment on author j&apos;s work in an interview or review.</data>
+   <data key="key5">dutch_criticism</data>
+   <data key="key6">Social, Offline, Unweighted</data>
+   <data key="key7">http://vlado.fmf.uni-lj.si/pub/networks/data/esna/literature.htm</data>
+
+   <!-- vertices -->
+    <node id="n0">
+      <data key="key0">5.6237973318168892, 2.1071238393332812</data>
+      <data key="key3">Andriesse, Peter</data>
+      <data key="key4">Andriesse, Peter</data>
+      <data key="key9">0.370399999999999999996</data>
+      <data key="key10">0.732299999999999999978</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n1">
+      <data key="key0">5.3352364593927071, 1.9911050937085795</data>
+      <data key="key3">Biesheuvel, Maarten</data>
+      <data key="key4">Biesheuvel, Maarten</data>
+      <data key="key9">0.558000000000000000015</data>
+      <data key="key10">0.107200000000000000001</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n2">
+      <data key="key0">5.7154926045749264, 1.8713093460730232</data>
+      <data key="key3">Donkers, Jan</data>
+      <data key="key4">Donkers, Jan</data>
+      <data key="key9">0.274899999999999999987</data>
+      <data key="key10">0.212700000000000000001</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n3">
+      <data key="key0">5.586823353225264, 1.9957518630974336</data>
+      <data key="key3">Hart, Maarten &apos;t</data>
+      <data key="key4">Hart, Maarten &apos;t</data>
+      <data key="key9">0.527999999999999999987</data>
+      <data key="key10">0.702999999999999999997</data>
+      <data key="key11">0.5</data>
+    </node>
+    <node id="n4">
+      <data key="key0">5.7274782393882742, 1.9889891383379894</data>
+      <data key="key3">Heeresma, Heere</data>
+      <data key="key4">Heeresma, Heere</data>
+      <data key="key9">0.57869999999999999999</data>
+      <data key="key10">0.77340000000000000001</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n5">
+      <data key="key0">5.7304900389871447, 2.2355473246856454</data>
+      <data key="key3">Hiddema, Arie B.</data>
+      <data key="key4">Hiddema, Arie B.</data>
+      <data key="key9">0.0474000000000000000014</data>
+      <data key="key10">0.630500000000000000006</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n6">
+      <data key="key0">5.566725464300025, 2.0527914169049764</data>
+      <data key="key3">Hotz, F.B.</data>
+      <data key="key4">Hotz, F.B.</data>
+      <data key="key9">0.327600000000000000005</data>
+      <data key="key10">0.659899999999999999978</data>
+      <data key="key11">0.949999999999999999989</data>
+    </node>
+    <node id="n7">
+      <data key="key0">5.7415363274756492, 1.9360930535987242</data>
+      <data key="key3">Jong, Oek De</data>
+      <data key="key4">Jong, Oek De</data>
+      <data key="key9">0.0498999999999999999993</data>
+      <data key="key10">0.686000000000000000023</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n8">
+      <data key="key0">5.7915451139264569, 2.1000857708594398</data>
+      <data key="key3">Joyce &amp; Co</data>
+      <data key="key4">Joyce &amp; Co</data>
+      <data key="key9">0.0188999999999999999994</data>
+      <data key="key10">0.267200000000000000011</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n9">
+      <data key="key0">5.6887497642382181, 1.9205864667808537</data>
+      <data key="key3">Kooiman, Dirk Ayelt</data>
+      <data key="key4">Kooiman, Dirk Ayelt</data>
+      <data key="key9">0.217099999999999999995</data>
+      <data key="key10">0.927500000000000000009</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n10">
+      <data key="key0">5.6905200422132731, 2.1488325062104043</data>
+      <data key="key3">Luijters, Guus</data>
+      <data key="key4">Luijters, Guus</data>
+      <data key="key9">0.0253999999999999999992</data>
+      <data key="key10">0.552400000000000000017</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n11">
+      <data key="key0">5.5699554577604502, 1.9432203873370271</data>
+      <data key="key3">Marissing, Lidy Van</data>
+      <data key="key4">Marissing, Lidy Van</data>
+      <data key="key9">0.776799999999999999983</data>
+      <data key="key10">0.524899999999999999987</data>
+      <data key="key11">0.949999999999999999989</data>
+    </node>
+    <node id="n12">
+      <data key="key0">5.5913996097824228, 2.0801291795736936</data>
+      <data key="key3">Matsier, Nicolaas</data>
+      <data key="key4">Matsier, Nicolaas</data>
+      <data key="key9">0.449500000000000000006</data>
+      <data key="key10">0.593400000000000000004</data>
+      <data key="key11">0.949999999999999999989</data>
+    </node>
+    <node id="n13">
+      <data key="key0">5.702948946153791, 2.0452774351016294</data>
+      <data key="key3">Meijsing, Doeschka</data>
+      <data key="key4">Meijsing, Doeschka</data>
+      <data key="key9">0.237600000000000000002</data>
+      <data key="key10">0.343000000000000000011</data>
+      <data key="key11">0.5</data>
+    </node>
+    <node id="n14">
+      <data key="key0">5.5512895528019461, 2.0015994918066284</data>
+      <data key="key3">Meinkema, Hannes</data>
+      <data key="key4">Meinkema, Hannes</data>
+      <data key="key9">0.434499999999999999992</data>
+      <data key="key10">0.361799999999999999991</data>
+      <data key="key11">0.5</data>
+    </node>
+    <node id="n15">
+      <data key="key0">5.4228599783411759, 2.0990264274055632</data>
+      <data key="key3">Meulenbelt, Anja</data>
+      <data key="key4">Meulenbelt, Anja</data>
+      <data key="key9">0.418900000000000000003</data>
+      <data key="key10">0.234399999999999999998</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n16">
+      <data key="key0">5.5313373901935146, 2.1206887260416996</data>
+      <data key="key3">Plomp, Hans</data>
+      <data key="key4">Plomp, Hans</data>
+      <data key="key9">0.535600000000000000026</data>
+      <data key="key10">0.646899999999999999979</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n17">
+      <data key="key0">5.2535326583879369, 1.9795452621751077</data>
+      <data key="key3">Portnoy, Ethel</data>
+      <data key="key4">Portnoy, Ethel</data>
+      <data key="key9">0.462399999999999999987</data>
+      <data key="key10">0.162400000000000000003</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n18">
+      <data key="key0">5.5117392328865673, 1.9745117227614819</data>
+      <data key="key3">Robberechts, Daniel</data>
+      <data key="key4">Robberechts, Daniel</data>
+      <data key="key9">0.783099999999999999973</data>
+      <data key="key10">0.671200000000000000018</data>
+      <data key="key11">0.949999999999999999989</data>
+    </node>
+    <node id="n19">
+      <data key="key0">5.641639371716769, 1.8874203761424417</data>
+      <data key="key3">Siebelink, Jan Geurt</data>
+      <data key="key4">Siebelink, Jan Geurt</data>
+      <data key="key9">0.424899999999999999992</data>
+      <data key="key10">0.0433999999999999999995</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n20">
+      <data key="key0">5.6947509267107135, 1.7043270729045616</data>
+      <data key="key3">Sijtsma, Bernard J.</data>
+      <data key="key4">Sijtsma, Bernard J.</data>
+      <data key="key9">0.496500000000000000008</data>
+      <data key="key10">0.285899999999999999999</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n21">
+      <data key="key0">5.8684204925825307, 1.9399820091198139</data>
+      <data key="key3">Vervoort, Hans</data>
+      <data key="key4">Vervoort, Hans</data>
+      <data key="key9">0.0179000000000000000006</data>
+      <data key="key10">0.415700000000000000012</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n22">
+      <data key="key0">5.6084998206547239, 1.9558965120244738</data>
+      <data key="key3">Vogelaar, Jacq Firmin</data>
+      <data key="key4">Vogelaar, Jacq Firmin</data>
+      <data key="key9">0.784899999999999999978</data>
+      <data key="key10">0.607500000000000000015</data>
+      <data key="key11">0.949999999999999999989</data>
+    </node>
+    <node id="n23">
+      <data key="key0">5.6438034429890198, 1.9760619691828722</data>
+      <data key="key3">Moor, W.A.M. De</data>
+      <data key="key4">Moor, W.A.M. De</data>
+      <data key="key9">0.338899999999999999991</data>
+      <data key="key10">0.324599999999999999997</data>
+      <data key="key11">0.5</data>
+    </node>
+    <node id="n24">
+      <data key="key0">5.6079200357143639, 2.0294898277151026</data>
+      <data key="key3">Deel, Tom Van</data>
+      <data key="key4">Deel, Tom Van</data>
+      <data key="key9">0.346200000000000000002</data>
+      <data key="key10">0.949299999999999999996</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n25">
+      <data key="key0">5.5275320695947965, 2.0403651085022236</data>
+      <data key="key3">Nuis, Aad</data>
+      <data key="key4">Nuis, Aad</data>
+      <data key="key9">0.594899999999999999981</data>
+      <data key="key10">0.581500000000000000016</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n26">
+      <data key="key0">5.7903379816185616, 1.9815140305096386</data>
+      <data key="key3">Peeters, Carel</data>
+      <data key="key4">Peeters, Carel</data>
+      <data key="key9">0.155300000000000000002</data>
+      <data key="key10">0.474699999999999999994</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n27">
+      <data key="key0">5.6390054254952116, 2.0527685754665903</data>
+      <data key="key3">Fens, Kees</data>
+      <data key="key4">Fens, Kees</data>
+      <data key="key9">0.284799999999999999987</data>
+      <data key="key10">0.611200000000000000016</data>
+      <data key="key11">0.5</data>
+    </node>
+    <node id="n28">
+      <data key="key0">5.6598438383263163, 2.0054343155915753</data>
+      <data key="key3">Mulder, Reinjan P.</data>
+      <data key="key4">Mulder, Reinjan P.</data>
+      <data key="key9">0.521400000000000000023</data>
+      <data key="key10">0.872599999999999999993</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n29">
+      <data key="key0">5.4925631522985876, 2.0831320194214529</data>
+      <data key="key3">Sitniakowsky, I.</data>
+      <data key="key4">Sitniakowsky, I.</data>
+      <data key="key9">0.565500000000000000008</data>
+      <data key="key10">0.334299999999999999988</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n30">
+      <data key="key0">5.6828778373563109, 1.790891925282333</data>
+      <data key="key3">Huisman, J.</data>
+      <data key="key4">Huisman, J.</data>
+      <data key="key9">0.306500000000000000011</data>
+      <data key="key10">0.0757000000000000000024</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n31">
+      <data key="key0">5.4460072037533225, 2.0094627404465935</data>
+      <data key="key3">Spaan, Henk</data>
+      <data key="key4">Spaan, Henk</data>
+      <data key="key9">0.607500000000000000015</data>
+      <data key="key10">0.396399999999999999996</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n32">
+      <data key="key0">5.5232713903798523, 1.9119346633185073</data>
+      <data key="key3">Mertens, Anthony</data>
+      <data key="key4">Mertens, Anthony</data>
+      <data key="key9">0.824399999999999999988</data>
+      <data key="key10">0.576700000000000000003</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n33">
+      <data key="key0">5.8011050579474688, 1.9052337889517146</data>
+      <data key="key3">Sanders, Wim</data>
+      <data key="key4">Sanders, Wim</data>
+      <data key="key9">0.176800000000000000002</data>
+      <data key="key10">0.149100000000000000003</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+    <node id="n34">
+      <data key="key0">5.5838863897548388, 2.1568314806234667</data>
+      <data key="key3">Komrij, Gerrit</data>
+      <data key="key4">Komrij, Gerrit</data>
+      <data key="key9">0.190100000000000000003</data>
+      <data key="key10">0.859799999999999999976</data>
+      <data key="key11">0.0500000000000000000007</data>
+    </node>
+
+   <!-- edges -->
+    <edge id="" source="n0" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n0" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n0" target="n34">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n0" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n1" target="n17">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n1" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n2" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n2" target="n30">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n2" target="n33">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n2" target="n9">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n2" target="n9">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n3" target="n11">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n3" target="n18">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n3" target="n22">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n3" target="n12">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n3" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n3" target="n27">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n3" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n4" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n4" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n4" target="n33">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n5" target="n10">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n6" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n6" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n6" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n6" target="n27">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n6" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n6" target="n34">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n6" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n7" target="n9">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n7" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n8" target="n13">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n9" target="n11">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n9" target="n22">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n9" target="n26">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n10" target="n12">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n10" target="n13">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n11" target="n14">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n11" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n11" target="n32">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n11" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n12" target="n14">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n12" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n12" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n12" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n12" target="n27">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n12" target="n34">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n12" target="n29">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n13" target="n22">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n13" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n13" target="n26">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n13" target="n27">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n13" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n13" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n18">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n22">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n27">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n29">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n31">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n32">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n14" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n15" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n16" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n16" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n18" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n18" target="n32">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n18" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n19" target="n22">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n19" target="n23">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n19" target="n30">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n19" target="n28">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n20" target="n30">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n21" target="n26">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n21" target="n33">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n22" target="n25">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n22" target="n32">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n22" target="n24">
+      <data key="key8">1</data>
+    </edge>
+    <edge id="" source="n23" target="n27">
+      <data key="key8">1</data>
+    </edge>
+
+  </graph>
+</graphml>
